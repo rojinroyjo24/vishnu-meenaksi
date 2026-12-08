@@ -267,7 +267,6 @@ export default function Home() {
                     alt="Vishnu and Meenakshi"
                   />
                 </div>
-                <p className="eyebrow">A traditional Kerala Hindu wedding</p>
                 <Ornament compact />
                 <p className="cover-label">The Wedding of</p>
                 <h1>
@@ -277,7 +276,6 @@ export default function Home() {
                 <button className="gold-button shimmer-button" onClick={openInvitation}>
                   Open Invitation <ArrowUpRight size={16} />
                 </button>
-                <p className="cover-hint">Tap to enter &amp; play music</p>
               </div>
             </div>
           </div>
