@@ -27,9 +27,8 @@ const jasmineImage =
 const coupleSilhouette = "/images/couple-silhouette.jpg";
 const couplePortrait = "/images/couple-portrait.jpg";
 
-// To use your own MP3 song instead of the built-in melody, place it in
-// client/public/music/song.mp3 and set CUSTOM_SONG_URL = "/music/song.mp3".
-const CUSTOM_SONG_URL = "";
+// Custom wedding song served from client/public/music/wedding-song.mp3
+const CUSTOM_SONG_URL = "/music/wedding-song.mp3";
 
 const mapUrl =
   "https://www.google.com/maps/search/?api=1&query=Lench%20MCP%20Convention%20Center%20Accord%20Hall%20Irinjalakuda";
