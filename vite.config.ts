@@ -1,10 +1,30 @@
 import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 import path from "node:path";
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
+
+function openGraphUrlPlugin(): Plugin {
+  const rawHost =
+    process.env.SITE_URL ||
+    process.env.VERCEL_PROJECT_PRODUCTION_URL ||
+    process.env.VERCEL_URL ||
+    "";
+  const siteUrl = rawHost
+    ? rawHost.startsWith("http")
+      ? rawHost.replace(/\/$/, "")
+      : `https://${rawHost.replace(/\/$/, "")}`
+    : "";
+
+  return {
+    name: "open-graph-url",
+    transformIndexHtml(html) {
+      return html.replaceAll("__SITE_URL__", siteUrl);
+    },
+  };
+}
 
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [react(), tailwindcss(), openGraphUrlPlugin()],
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "client", "src"),
