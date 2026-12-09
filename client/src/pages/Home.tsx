@@ -26,6 +26,8 @@ const jasmineImage =
   "https://files.manuscdn.com/search-media/310519663887788545/8v9uJOUuKT6oVmAFmgkKo3/f84Emm4bE5EYGWNGrJTVYa.jpg";
 const coupleSilhouette = "/images/couple-silhouette.jpg";
 const couplePortrait = "/images/couple-portrait.jpg";
+const groomIllustration = "/images/groom-illustration.jpg";
+const brideIllustration = "/images/bride-illustration.jpg";
 
 // Custom wedding song served from client/public/music/wedding-song.mp3
 const CUSTOM_SONG_URL = "/music/wedding-song.mp3";
@@ -436,7 +438,11 @@ export default function Home() {
           <div className="couple-grid">
             <article className="person-card">
               <div className="portrait portrait-groom">
-                <span>V</span>
+                <img
+                  src={groomIllustration}
+                  alt="Illustrated portrait of Vishnu Vinayan"
+                  loading="lazy"
+                />
               </div>
               <p className="person-role">The groom</p>
               <h3>Vishnu Vinayan</h3>
@@ -450,7 +456,11 @@ export default function Home() {
             <div className="ampersand">&amp;</div>
             <article className="person-card person-card-bride">
               <div className="portrait portrait-bride">
-                <span>M</span>
+                <img
+                  src={brideIllustration}
+                  alt="Illustrated portrait of Meenakshi"
+                  loading="lazy"
+                />
               </div>
               <p className="person-role">The bride</p>
               <h3>Meenakshi</h3>
