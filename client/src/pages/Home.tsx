@@ -551,7 +551,7 @@ export default function Home() {
             </p>
             <div className="venue-card">
               <p className="venue-label">Reception &amp; Lunch</p>
-              <h3>Lench MCP Convention Center</h3>
+              <h3>Lunch MCP Convention Center</h3>
               <p>Accord Hall, Irinjalakuda</p>
               <div className="venue-time">
                 <Clock3 size={14} /> <span>11:00 AM – 3:00 PM</span>
