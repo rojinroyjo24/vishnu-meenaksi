@@ -496,12 +496,6 @@ export default function Home() {
                 </span>
               </div>
               <div>
-                <Clock3 />
-                <span>
-                  <small>Time</small>11:00 AM – 3:00 PM
-                </span>
-              </div>
-              <div>
                 <MapPin />
                 <span>
                   <small>Venue</small>Guruvayur Sree Krishna Temple
@@ -559,6 +553,9 @@ export default function Home() {
               <p className="venue-label">Reception &amp; Lunch</p>
               <h3>Lench MCP Convention Center</h3>
               <p>Accord Hall, Irinjalakuda</p>
+              <div className="venue-time">
+                <Clock3 size={14} /> <span>11:00 AM – 3:00 PM</span>
+              </div>
               <a
                 className="gold-button small"
                 href={mapUrl}

@@ -1326,6 +1326,21 @@ img {
   margin: 0;
 }
 
+.venue-time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--cream);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+
+.venue-time svg {
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
 /* Closing & Footer */
 .closing-section {
   background: var(--ivory);
